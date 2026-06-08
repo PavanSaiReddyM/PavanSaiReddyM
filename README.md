@@ -1,17 +1,8 @@
 <div align="center">
 
-```
-██████╗  █████╗ ██╗   ██╗ █████╗ ███╗   ██╗
-██╔══██╗██╔══██╗██║   ██║██╔══██╗████╗  ██║
-██████╔╝███████║██║   ██║███████║██╔██╗ ██║
-██╔═══╝ ██╔══██║╚██╗ ██╔╝██╔══██║██║╚██╗██║
-██║     ██║  ██║ ╚████╔╝ ██║  ██║██║ ╚████║
-╚═╝     ╚═╝  ╚═╝  ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═══╝
-```
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:00BCD4&height=220&section=header&text=Pavan%20Sai%20Reddy%20Moola&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20DSA%20Practitioner%20%7C%20CS%20%40%20NIT%20Delhi&descSize=18&descAlignY=60&animation=fadeIn)
 
-### `Full Stack Developer` · `DSA Practitioner` · `CS @ NIT Delhi`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+scalable+systems+from+scratch;413%2B+LeetCode+problems+and+counting;Currently+crafting+AegisFlow+%F0%9F%9B%A1%EF%B8%8F;Open+to+SWE+opportunities+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+scalable+systems+from+scratch+%F0%9F%9A%80;413%2B+LeetCode+problems+and+counting+%F0%9F%92%AA;Currently+crafting+AegisFlow+%F0%9F%9B%A1%EF%B8%8F;Open+to+SWE+Opportunities+%F0%9F%9F%A2" alt="Typing SVG" />
 
 <br/>
 
@@ -162,5 +153,7 @@ Stack: React.js · Tailwind · Node.js · Express.js · MongoDB · JWT · Cloudi
 *"First, solve the problem. Then, write the code."*
 
 [![Email](https://img.shields.io/badge/Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saireddymoola@gmail.com)
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00BCD4,100:0D47A1&height=120&section=footer)
 
 </div>
